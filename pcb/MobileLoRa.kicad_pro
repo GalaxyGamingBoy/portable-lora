@@ -443,7 +443,7 @@
         "uuid": "3aea982e-4417-4c9b-a78c-c25e152fadbd"
       }
     ],
-    "used_designators": "IC1,R1-12,#FLG1-3,BT1,C1-6,#PWR1-19,J1,U1-2",
+    "used_designators": "IC1,R1-12,#FLG1-3,BT1-2,D1,Q1,C1-6,#PWR1-19,J1,U1-2",
     "variants": []
   },
   "sheets": [
