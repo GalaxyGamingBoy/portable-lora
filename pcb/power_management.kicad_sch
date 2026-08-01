@@ -1276,6 +1276,12 @@
 		(uuid "be0edc25-ca69-4ddf-bfc7-08341dfdf0b2")
 	)
 	(junction
+		(at 109.22 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2835cbd2-8547-4d88-ac74-2dc3a5b93696")
+	)
+	(junction
 		(at 26.67 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1355,6 +1361,16 @@
 	)
 	(wire
 		(pts
+			(xy 152.4 76.2) (xy 165.1 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "00c5eb58-446b-4a62-a5b0-43e8f86bd819")
+	)
+	(wire
+		(pts
 			(xy 19.05 67.31) (xy 71.12 67.31)
 		)
 		(stroke
@@ -1392,6 +1408,16 @@
 			(type default)
 		)
 		(uuid "0e8feb04-ec20-48ad-9bad-17a45271c71c")
+	)
+	(wire
+		(pts
+			(xy 109.22 46.99) (xy 109.22 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "101a9363-c912-4842-98fe-15c62341c97c")
 	)
 	(wire
 		(pts
@@ -1445,7 +1471,7 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 49.53) (xy 96.52 49.53)
+			(xy 55.88 49.53) (xy 99.06 49.53)
 		)
 		(stroke
 			(width 0)
@@ -1462,16 +1488,6 @@
 			(type default)
 		)
 		(uuid "3b344d26-a62d-4e3c-90b1-eaf4e40adaa0")
-	)
-	(wire
-		(pts
-			(xy 109.22 46.99) (xy 109.22 57.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4454c4e6-4ade-47aa-96a0-c78082c6a5a2")
 	)
 	(wire
 		(pts
@@ -1502,6 +1518,16 @@
 			(type default)
 		)
 		(uuid "560472a0-87c1-40c2-9e66-aef68fb9de5a")
+	)
+	(wire
+		(pts
+			(xy 109.22 55.88) (xy 109.22 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56100f73-a716-4c23-8464-caa21ad112e7")
 	)
 	(wire
 		(pts
@@ -1625,6 +1651,16 @@
 	)
 	(wire
 		(pts
+			(xy 68.58 83.82) (xy 82.55 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c14bdafb-7ee0-4e95-a4c6-7d11d95353d5")
+	)
+	(wire
+		(pts
 			(xy 26.67 69.85) (xy 71.12 69.85)
 		)
 		(stroke
@@ -1632,6 +1668,16 @@
 			(type default)
 		)
 		(uuid "c5f60436-ac65-4028-96c9-11263b0a542e")
+	)
+	(wire
+		(pts
+			(xy 109.22 55.88) (xy 111.76 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb3a24ac-5ab5-465d-8b13-90c778f654b1")
 	)
 	(bus
 		(pts
@@ -1733,8 +1779,18 @@
 		)
 		(uuid "332e0354-7948-4e71-8aca-81a43cbecb5c")
 	)
+	(label "PWRMUX_OUT"
+		(at 152.4 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "343ba277-5050-4357-ac85-645044a29ea4")
+	)
 	(label "USBC.VBUS"
-		(at 88.9 46.99 0)
+		(at 87.63 46.99 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1762,6 +1818,16 @@
 			(justify right bottom)
 		)
 		(uuid "b7be460c-df7d-4d2c-a1e6-8fee9881b6f3")
+	)
+	(label "PWRMUX_OUT"
+		(at 68.58 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c1cd8c79-0036-4a7f-920a-7dfba0a19ede")
 	)
 	(label "PWRMUX_OUT"
 		(at 143.51 62.23 90)
@@ -1982,6 +2048,164 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 165.1 76.2 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "14c98a7b-ba0d-4040-b43a-4b4d5c5a8227")
+		(property "Reference" "#FLG03"
+			(at 167.005 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 168.91 76.1999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 165.1 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 165.1 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2320db78-00da-47ac-9642-5bfbb9eb4861")
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
+					(reference "#FLG03")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 90.17 83.82 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1b508bbe-8056-4ccb-ac5e-d34b9d247e85")
+		(property "Reference" "#PWR019"
+			(at 96.52 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 93.98 83.8199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 90.17 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 90.17 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 90.17 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a485d687-7352-4275-95c9-3bd48593cfcd")
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 48.26 76.2 0)
 		(unit 1)
@@ -2137,12 +2361,86 @@
 		)
 		(instances
 			(project "MobileLoRa"
-				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
 					(reference "C2")
 					(unit 1)
 				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 111.76 48.26 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "34a9aecc-bf16-4e5e-b00c-688a15bcf1e8")
+		(property "Reference" "#PWR017"
+			(at 111.76 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 111.76 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 111.76 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 111.76 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b323e98d-d8c0-46a6-a8e8-d7a086d2ad61")
+		)
+		(instances
+			(project "MobileLoRa"
 				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
-					(reference "C2")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -2219,10 +2517,6 @@
 		)
 		(instances
 			(project "MobileLoRa"
-				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd"
-					(reference "#PWR012")
-					(unit 1)
-				)
 				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
 					(reference "#PWR012")
 					(unit 1)
@@ -2554,6 +2848,164 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 106.68 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7370d22c-f117-4a58-880b-551ffdac834a")
+		(property "Reference" "#PWR018"
+			(at 106.68 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 106.68 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 106.68 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 106.68 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 106.68 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0325869f-84f4-490d-89a8-aea115e1761f")
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 102.87 49.53 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "76ff8e5d-4104-475d-afbc-9b3295445e9b")
+		(property "Reference" "C5"
+			(at 102.87 41.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10μF"
+			(at 102.87 44.45 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 50.4952 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 102.87 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47cbd064-3f79-426c-bd62-5ea06f871108")
+		)
+		(pin "2"
+			(uuid "14f3ad92-b96c-41a3-bacc-e973a22555f1")
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 127 64.77 90)
 		(unit 1)
 		(body_style 1)
@@ -2702,10 +3154,6 @@
 		)
 		(instances
 			(project "MobileLoRa"
-				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd"
-					(reference "#PWR014")
-					(unit 1)
-				)
 				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
 					(reference "#PWR014")
 					(unit 1)
@@ -3195,6 +3643,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 86.36 83.82 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9f66fa94-ec43-41f9-887e-54d66592cefb")
+		(property "Reference" "C6"
+			(at 86.36 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10μF"
+			(at 86.36 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 82.55 84.7852 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 86.36 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3bef7dba-f5e2-496b-92c2-2e93b30e0dea")
+		)
+		(pin "2"
+			(uuid "a191ab9a-b27d-4660-b2d9-28c5dff3aecf")
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 26.67 77.47 0)
 		(unit 1)
@@ -3423,10 +3951,6 @@
 		)
 		(instances
 			(project "MobileLoRa"
-				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd"
-					(reference "#PWR013")
-					(unit 1)
-				)
 				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
 					(reference "#PWR013")
 					(unit 1)
@@ -3597,10 +4121,6 @@
 		)
 		(instances
 			(project "MobileLoRa"
-				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd"
-					(reference "U1")
-					(unit 1)
-				)
 				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
 					(reference "U1")
 					(unit 1)
@@ -3941,85 +4461,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:PWR_FLAG")
-		(at 143.51 62.23 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ea9a9909-8a3d-4401-93dd-7ee2bff3a25d")
-		(property "Reference" "#FLG02"
-			(at 145.415 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 147.32 62.2299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 143.51 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Special symbol for telling ERC where power comes from"
-			(at 143.51 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a8b2f4b4-bf5e-409c-9b18-02fa352ec4e1")
-		)
-		(instances
-			(project "MobileLoRa"
-				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
-					(reference "#FLG02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 123.19 64.77 90)
 		(unit 1)
@@ -4094,6 +4535,88 @@
 			(project "MobileLoRa"
 				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 111.76 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f889e335-fca0-40f9-ab5d-9e04acf86686")
+		(property "Reference" "C4"
+			(at 115.57 50.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10μF"
+			(at 115.57 53.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 112.7252 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 111.76 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "111b0d88-0515-4b77-adb9-d742a5a2012c")
+		)
+		(pin "2"
+			(uuid "fe8bf734-4652-4171-89a8-d30b7d130e2e")
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/d8e61056-f036-49fd-a560-57d68023b41d"
+					(reference "C4")
 					(unit 1)
 				)
 			)
