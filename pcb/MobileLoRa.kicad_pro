@@ -389,6 +389,15 @@
       "sort_field": "Reference"
     },
     "bus_aliases": {
+      "GPIO": [
+        "P0_[6..17]",
+        "P0_[19..27]",
+        "P1_[0..15]"
+      ],
+      "SWD": [
+        "SWDIO",
+        "SWDCLK"
+      ],
       "USB": [
         "DP",
         "DM",
@@ -443,7 +452,7 @@
         "uuid": "3aea982e-4417-4c9b-a78c-c25e152fadbd"
       }
     ],
-    "used_designators": "IC1,R1-12,#FLG1-3,BT1-2,D1,Q1,C1-6,#PWR1-19,J1,U1-2",
+    "used_designators": "AE1,L1-2,IC1,R1-12,BT1-2,#FLG1-3,SW1,U1-2,C1-22,Y1-2,#PWR1-39,D1,Q1,J1",
     "variants": []
   },
   "sheets": [
@@ -458,6 +467,10 @@
     [
       "d8e61056-f036-49fd-a560-57d68023b41d",
       "Power Management"
+    ],
+    [
+      "a2b22a32-0b74-41cd-b647-7c9c74482f6d",
+      "MCU"
     ]
   ],
   "text_variables": {},

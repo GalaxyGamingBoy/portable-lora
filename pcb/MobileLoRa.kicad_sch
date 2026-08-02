@@ -5,6 +5,14 @@
 	(uuid "3aea982e-4417-4c9b-a78c-c25e152fadbd")
 	(paper "A4")
 	(lib_symbols)
+	(no_connect
+		(at 33.02 55.88)
+		(uuid "2f2dc6cc-d35c-45e1-9e15-7f66ede8ff6a")
+	)
+	(no_connect
+		(at 33.02 52.07)
+		(uuid "c26b169a-463e-44da-b3a0-8b707dc5f069")
+	)
 	(bus
 		(pts
 			(xy 33.02 36.83) (xy 58.42 36.83)
@@ -35,6 +43,16 @@
 		)
 		(uuid "4600b47a-5f62-4dd0-9db2-df0c3695ebf6")
 	)
+	(bus
+		(pts
+			(xy 33.02 48.26) (xy 58.42 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "baa06ea9-33fb-437d-908a-77d5bc247ee2")
+	)
 	(wire
 		(pts
 			(xy 33.02 34.29) (xy 58.42 34.29)
@@ -54,6 +72,16 @@
 			(justify right bottom)
 		)
 		(uuid "2b6b140a-12a0-44db-ad57-3bb7beabd6c1")
+	)
+	(label "USBC{USB}"
+		(at 58.42 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5480a599-429a-41c4-bb3e-2ab3da60cdab")
 	)
 	(label "BATTERY_POWER"
 		(at 58.42 19.05 180)
@@ -84,6 +112,82 @@
 			(justify right bottom)
 		)
 		(uuid "cfbe5ee7-2703-4654-8514-4d0a62c7dc0f")
+	)
+	(sheet
+		(at 15.24 45.72)
+		(size 17.78 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a2b22a32-0b74-41cd-b647-7c9c74482f6d")
+		(property "Sheetname" "MCU"
+			(at 15.24 45.0084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 15.24 59.0046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "AIN[0..7]" bidirectional
+			(at 33.02 55.88 0)
+			(uuid "2bb2dd39-f65e-43c9-8f77-0f56eea83f7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "USBC{USB}" input
+			(at 33.02 48.26 0)
+			(uuid "0da7ad0a-6949-40a3-b024-7b9036f85fe4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{GPIO}" bidirectional
+			(at 33.02 52.07 0)
+			(uuid "9fc2c580-d181-4671-a895-8714602cadb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd"
+					(page "4")
+				)
+			)
+		)
 	)
 	(sheet
 		(at 15.24 31.75)
