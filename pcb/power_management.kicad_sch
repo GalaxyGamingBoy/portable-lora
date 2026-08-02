@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "56482fc5-b82e-434e-a100-05e2bd4818f7")
 	(paper "A4")
+	(title_block
+		(title "Board Power Management")
+		(date "2026-08-02")
+		(rev "0.1")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
