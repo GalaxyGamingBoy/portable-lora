@@ -1740,6 +1740,12 @@
 		(uuid "afb21063-1364-4b78-a750-1fe1ad4c709c")
 	)
 	(junction
+		(at 60.96 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "22a6af56-9cf2-460b-959d-955ce7f8fa13")
+	)
+	(junction
 		(at 123.19 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1953,6 +1959,16 @@
 			(type default)
 		)
 		(uuid "a766a2ee-ac46-48e9-9499-d0820d86e2b5")
+	)
+	(wire
+		(pts
+			(xy 60.96 26.67) (xy 66.04 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad52164c-e939-41a5-8750-376ffc7d22b7")
 	)
 	(wire
 		(pts
@@ -2625,6 +2641,84 @@
 			(project "MobileLoRa"
 				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/de8f7064-2ecd-45b1-aa9b-1619b59c4812"
 					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 66.04 26.67 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "802bad74-0500-4b54-940a-c0a805273056")
+		(property "Reference" "#FLG02"
+			(at 66.04 24.765 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 66.04 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 66.04 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "06a09634-427b-4419-a2bc-56973a93f848")
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/de8f7064-2ecd-45b1-aa9b-1619b59c4812"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)

@@ -10,6 +10,10 @@
 		(uuid "2f2dc6cc-d35c-45e1-9e15-7f66ede8ff6a")
 	)
 	(no_connect
+		(at 33.02 59.69)
+		(uuid "39c6996b-f4a1-42b7-a922-792802240f6d")
+	)
+	(no_connect
 		(at 33.02 52.07)
 		(uuid "c26b169a-463e-44da-b3a0-8b707dc5f069")
 	)
@@ -115,7 +119,7 @@
 	)
 	(sheet
 		(at 15.24 45.72)
-		(size 17.78 12.7)
+		(size 17.78 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -141,7 +145,7 @@
 			)
 		)
 		(property "Sheetfile" "mcu.kicad_sch"
-			(at 15.24 59.0046 0)
+			(at 15.24 62.8146 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -174,6 +178,16 @@
 		(pin "{GPIO}" bidirectional
 			(at 33.02 52.07 0)
 			(uuid "9fc2c580-d181-4671-a895-8714602cadb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{SWD}" bidirectional
+			(at 33.02 59.69 0)
+			(uuid "3220a095-6d47-4459-b716-76acae948a84")
 			(effects
 				(font
 					(size 1.27 1.27)
