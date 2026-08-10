@@ -416,6 +416,11 @@
         "P0_[19..27]",
         "P1_[0..15]"
       ],
+      "SPI": [
+        "SCLK",
+        "MOSI",
+        "MISO"
+      ],
       "SWD": [
         "SWDIO",
         "SWDCLK"
@@ -474,7 +479,7 @@
         "uuid": "3aea982e-4417-4c9b-a78c-c25e152fadbd"
       }
     ],
-    "used_designators": "AE1,L1-2,IC1,R1-12,BT1-2,#FLG1-3,SW1,U1-2,C1-23,Y1-2,#PWR1-40,D1,Q1,J1",
+    "used_designators": "AE1,L1-10,IC1-2,R1-16,BT1-2,#FLG1-3,FB1,U1-3,SW1,C1-43,Y1-3,#PWR1-60,D1,Q1,J1-2",
     "variants": []
   },
   "sheets": [
@@ -493,6 +498,10 @@
     [
       "a2b22a32-0b74-41cd-b647-7c9c74482f6d",
       "MCU"
+    ],
+    [
+      "a476b301-6fbc-43dc-be53-0aad5a6f74bb",
+      "Radio"
     ]
   ],
   "text_variables": {},

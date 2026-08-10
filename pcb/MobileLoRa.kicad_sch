@@ -209,6 +209,52 @@
 		)
 	)
 	(sheet
+		(at 15.24 71.12)
+		(size 17.78 3.81)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a476b301-6fbc-43dc-be53-0aad5a6f74bb")
+		(property "Sheetname" "Radio"
+			(at 15.24 70.4084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "radio.kicad_sch"
+			(at 15.24 75.5146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 15.24 31.75)
 		(size 17.78 7.62)
 		(exclude_from_sim no)
