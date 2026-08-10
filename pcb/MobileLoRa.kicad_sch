@@ -210,7 +210,7 @@
 	)
 	(sheet
 		(at 15.24 71.12)
-		(size 17.78 3.81)
+		(size 17.78 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -236,7 +236,7 @@
 			)
 		)
 		(property "Sheetfile" "radio.kicad_sch"
-			(at 15.24 75.5146 0)
+			(at 15.24 86.9446 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -244,6 +244,56 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "BUSY" bidirectional
+			(at 33.02 73.66 0)
+			(uuid "92009194-06c7-4678-be90-840127814a4a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "IQR" bidirectional
+			(at 33.02 76.2 0)
+			(uuid "45c3afa5-f5eb-43c6-8540-14b917b393b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "NSS" bidirectional
+			(at 33.02 78.74 0)
+			(uuid "2f877f6c-7233-4832-b3f7-860d8ac9f2a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "{SPI}" bidirectional
+			(at 33.02 81.28 0)
+			(uuid "cb00b8eb-e078-4163-943c-b2747e59f5c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "~{RESET}" input
+			(at 33.02 83.82 0)
+			(uuid "48093d20-c94d-4110-babc-6abb77c98bde")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
