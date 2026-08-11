@@ -1,0 +1,6 @@
+board:
+  name: pr_nrf52840
+  full_name: Portable Radio nRF52840 Board
+  vendor: PortableRadio
+  socs:
+    - name: nrf52840

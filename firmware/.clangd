@@ -1,0 +1,7 @@
+CompileFlags:
+  Remove:
+    - -fno-reorder-functions
+    - -mfp16-format=ieee
+    - --param=min-pagesize=0
+    - -mtp=soft
+    - -fno-printf-return-value
