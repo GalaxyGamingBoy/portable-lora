@@ -1,0 +1,4 @@
+Message = {
+  "type": uint,
+  "data": bstr
+}

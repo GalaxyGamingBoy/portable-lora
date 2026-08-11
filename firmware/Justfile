@@ -1,11 +1,15 @@
 set dotenv-load
 
+# Generate CMake ZCBOR files
+gen_zcbor:
+  zcbor code -c src/cddl/message.cddl -d -e -t Message --output-cmake src/generated/zMessage.cmake
+
 # Builds a development build with pristine environment and compile commands
-build_dev_pristine:
+build_dev_pristine: gen_zcbor
   west build -b pr_nrf52840 -p -- -DBOARD_ROOT=$PWD -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
 
 # Builds a development build with compile commands
-build_dev:
+build_dev: gen_zcbor
   west build -b pr_nrf52840 -- -DBOARD_ROOT=$PWD -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
 
 # Starts a RENODE console session with the board loaded
