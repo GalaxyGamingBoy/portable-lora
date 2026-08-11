@@ -1,0 +1,8 @@
+using sysbus
+
+mach create
+machine LoadPlatformDescription @platforms/boards/nrf52840dk_nrf52840.repl
+sysbus LoadELF @build/firmware/zephyr/zephyr.elf
+
+emulation CreateUartPtyTerminal "term" "/tmp/uart"
+connector Connect uart0 term

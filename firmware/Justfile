@@ -1,5 +1,17 @@
+set dotenv-load
+
+# Builds a development build with pristine environment and compile commands
 build_dev_pristine:
   west build -b pr_nrf52840 -p -- -DBOARD_ROOT=$PWD -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
 
+# Builds a development build with compile commands
 build_dev:
   west build -b pr_nrf52840 -- -DBOARD_ROOT=$PWD -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+
+# Starts a RENODE console session with the board loaded
+emu:
+  $RENODE_EXEC --console renode.resc
+
+# Start a TTY connected to UART0
+emu_tty:
+  minicom -D /dev/tty
