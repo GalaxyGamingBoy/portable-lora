@@ -1,6 +1,7 @@
 /dts-v1/;
 
 #include <nordic/nrf52840_qiaa.dtsi>
+#include "pr_nrf52840-pinctrl.dtsi"
 
 / {
   model = "Portable Radio nRF52840 Board";
@@ -13,6 +14,8 @@
     zephyr,flash = &flash0;
     zephyr,code-partition = &slot0_partition;
   };
+
+  aliases {};
 };
 
 &uart0 {
@@ -66,27 +69,5 @@ zephyr_udc0: &usbd {
 			label = "storage";
 			reg = <0x0008c000 0x00008000>;
 		};
-  };
-};
-
-&pinctrl {
-  uart0_default: uart0_default {
-    group1 {
-      psels = <
-        NRF_PSEL(UART_TX, 0, 6)
-        NRF_PSEL(UART_RX, 0, 8)
-      >;
-    };
-  };
-
-  uart0_sleep: uart0_sleep {
-    group1 {
-      psels = <
-        NRF_PSEL(UART_TX, 0, 6)
-        NRF_PSEL(UART_RX, 0, 8)
-      >;
-
-      low-power-enable;
-    };
   };
 };
