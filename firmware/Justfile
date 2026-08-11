@@ -1,0 +1,5 @@
+build_dev_pristine:
+  west build -b pr_nrf52840 -p -- -DBOARD_ROOT=$PWD -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
+
+build_dev:
+  west build -b pr_nrf52840 -- -DBOARD_ROOT=$PWD -DCMAKE_EXPORT_COMPILE_COMMANDS=ON
