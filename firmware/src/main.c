@@ -6,6 +6,7 @@
 #define USB_CDC_ACM_DEV DEVICE_DT_GET(USB_CDC_ACM_NODE)
 static const struct device *usb = USB_CDC_ACM_DEV;
 
+#if CONFIG_USB_SERIAL
 #define USBD_VID 0x1234
 #define USBD_PID 0x1234
 #define USBD_MFR "PortableRadio"
@@ -16,6 +17,7 @@ USBD_DESC_STRING_DEFINE(usbd_mfr, USBD_MFR, USBD_DUT_STRING_MANUFACTURER);
 USBD_DESC_STRING_DEFINE(usbd_pro, USBD_PRO, USBD_DUT_STRING_PRODUCT);
 USBD_DESC_CONFIG_DEFINE(usbd_cnf_desc, "Default Configuration");
 USBD_CONFIGURATION_DEFINE(usbd_cnf, 0, 250, &usbd_cnf_desc);
+#endif
 
 LOG_MODULE_REGISTER(PortableRadio, LOG_LEVEL_DBG);
 
@@ -24,6 +26,7 @@ int main() {
 
   int ret;
 
+#if CONFIG_USB_SERIAL
   LOG_INF("Checking USB device...");
   if (!device_is_ready(usb)) {
     LOG_ERR("USB device is not ready");
@@ -80,6 +83,9 @@ int main() {
     return 0;
   }
   LOG_INF("USB device enabled!");
+#else
+  LOG_INF("USB support is not enabled!");
+#endif
 
   k_yield();
 }
