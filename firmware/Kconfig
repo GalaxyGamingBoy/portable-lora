@@ -3,3 +3,19 @@ source "Kconfig.zephyr"
 config USB_SERIAL
   bool "Enable USB_SERIAL support"
   default y
+
+config USBD_VENDOR_ID
+  hex "USB Vendor ID descriptor"
+  default 0x1234
+
+config USBD_PRODUCT_ID
+  hex "USB Product ID descriptor"
+  default 0x1234
+
+config USBD_MANUFACTURER
+  string "USB Product Manufacturer"
+  default "PortableRadio"
+
+config USBD_PRODUCT
+  string "USB Product Name"
+  default "PortableRadio"

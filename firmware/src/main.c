@@ -7,14 +7,12 @@
 static const struct device *usb = USB_CDC_ACM_DEV;
 
 #if CONFIG_USB_SERIAL
-#define USBD_VID 0x1234
-#define USBD_PID 0x1234
-#define USBD_MFR "PortableRadio"
-#define USBD_PRO "PortableRadio"
-USBD_DEVICE_DEFINE(usbd, USB_CDC_ACM_DEV, USBD_VID, USBD_PID);
+USBD_DEVICE_DEFINE(usbd, USB_CDC_ACM_DEV, CONFIG_USBD_VENDOR_ID,
+                   CONFIG_USBD_PRODUCT_ID);
 USBD_DESC_LANG_DEFINE(usbd_lang);
-USBD_DESC_STRING_DEFINE(usbd_mfr, USBD_MFR, USBD_DUT_STRING_MANUFACTURER);
-USBD_DESC_STRING_DEFINE(usbd_pro, USBD_PRO, USBD_DUT_STRING_PRODUCT);
+USBD_DESC_STRING_DEFINE(usbd_mfr, CONFIG_USBD_MANUFACTURER,
+                        USBD_DUT_STRING_MANUFACTURER);
+USBD_DESC_STRING_DEFINE(usbd_pro, CONFIG_USBD_PRODUCT, USBD_DUT_STRING_PRODUCT);
 USBD_DESC_CONFIG_DEFINE(usbd_cnf_desc, "Default Configuration");
 USBD_CONFIGURATION_DEFINE(usbd_cnf, 0, 250, &usbd_cnf_desc);
 #endif
@@ -22,7 +20,7 @@ USBD_CONFIGURATION_DEFINE(usbd_cnf, 0, 250, &usbd_cnf_desc);
 LOG_MODULE_REGISTER(PortableRadio, LOG_LEVEL_DBG);
 
 int main() {
-  LOG_INF("Portable LoRa - v0.1.0");
+  LOG_INF("Portable Radio - v0.1.0");
 
   int ret;
 
