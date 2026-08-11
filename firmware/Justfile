@@ -14,4 +14,4 @@ emu:
 
 # Start a TTY connected to UART0
 emu_tty:
-  minicom -D /dev/tty
+  minicom -D /tmp/uart
