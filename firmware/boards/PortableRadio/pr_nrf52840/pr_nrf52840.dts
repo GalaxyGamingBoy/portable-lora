@@ -15,7 +15,9 @@
     zephyr,code-partition = &slot0_partition;
   };
 
-  aliases {};
+  aliases {
+    usb = &zephyr_udc0;
+  };
 };
 
 &uart0 {
