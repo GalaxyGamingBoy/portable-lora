@@ -28,24 +28,7 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [
-      [
-        "multiple_net_names|1460500|952500|100c1704-b6ac-484e-aa52-b5a02576492b|297de98a-7d39-45ec-a9ce-0b9c00dd99b9|/3aea982e-4417-4c9b-a78c-c25e152fadbd/a2b22a32-0b74-41cd-b647-7c9c74482f6d|/3aea982e-4417-4c9b-a78c-c25e152fadbd/a2b22a32-0b74-41cd-b647-7c9c74482f6d|/3aea982e-4417-4c9b-a78c-c25e152fadbd/a2b22a32-0b74-41cd-b647-7c9c74482f6d",
-        "VSS_PA is GND of ANT"
-      ],
-      [
-        "multiple_net_names|1638300|177800|3a7876ce-d795-4954-9173-8110b5b8d121|05ac709c-d5cb-4f13-b9d8-c1e9e1b0adb7|/3aea982e-4417-4c9b-a78c-c25e152fadbd/a2b22a32-0b74-41cd-b647-7c9c74482f6d|/3aea982e-4417-4c9b-a78c-c25e152fadbd/a2b22a32-0b74-41cd-b647-7c9c74482f6d|/3aea982e-4417-4c9b-a78c-c25e152fadbd/a2b22a32-0b74-41cd-b647-7c9c74482f6d",
-        "VDD is POWER"
-      ],
-      [
-        "multiple_net_names|2222500|546100|119b5cd7-4724-46fb-a739-8fd81f96e4f0|5b2c1dea-4415-472a-a123-5b421825a238|/3aea982e-4417-4c9b-a78c-c25e152fadbd/a2b22a32-0b74-41cd-b647-7c9c74482f6d|/3aea982e-4417-4c9b-a78c-c25e152fadbd/a2b22a32-0b74-41cd-b647-7c9c74482f6d|/3aea982e-4417-4c9b-a78c-c25e152fadbd/a2b22a32-0b74-41cd-b647-7c9c74482f6d",
-        "nRF52840 - NO CONNECT"
-      ],
-      [
-        "pin_not_driven|330200|1498600|43e971bf-b9c8-4da9-a406-68bdee9dfcc3|00000000-0000-0000-0000-000000000000|/3aea982e-4417-4c9b-a78c-c25e152fadbd/a2b22a32-0b74-41cd-b647-7c9c74482f6d|/3aea982e-4417-4c9b-a78c-c25e152fadbd/a2b22a32-0b74-41cd-b647-7c9c74482f6d|",
-        "TODO:"
-      ]
-    ],
+    "erc_exclusions": [],
     "meta": {
       "version": 0
     },
@@ -483,7 +466,7 @@
         "uuid": "3aea982e-4417-4c9b-a78c-c25e152fadbd"
       }
     ],
-    "used_designators": "NT1-13,AE1,L1-10,IC1-2,R1-21,BT1-2,#FLG1-7,U1-4,SW1,FB1,C1-46,Y1-3,#PWR1-69,D1-2,Q1,J1-4",
+    "used_designators": "NT1-16,AE1,L1-10,IC1-2,R1-21,BT1-2,#FLG1-10,U1-4,SW1,FB1,C1-46,Y1-3,#PWR1-69,D1-2,Q1,J1-4",
     "variants": []
   },
   "sheets": [

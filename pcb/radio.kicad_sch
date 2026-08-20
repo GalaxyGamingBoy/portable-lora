@@ -9319,7 +9319,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT65P210X110-6N"
+		(property "Footprint" "RF:SOT65P210X110-6N"
 			(at 246.38 239.7 0)
 			(hide yes)
 			(show_name no)
