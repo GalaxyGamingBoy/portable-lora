@@ -1558,6 +1558,12 @@
 		(uuid "2fd83d94-965c-4f56-a6eb-0f1fe0f4fefa")
 	)
 	(junction
+		(at 91.44 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4ab49741-2d08-4293-8400-12a60ce24658")
+	)
+	(junction
 		(at 227.33 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1624,6 +1630,16 @@
 	)
 	(wire
 		(pts
+			(xy 30.48 20.32) (xy 59.69 20.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06757761-85ef-4a1b-b166-369077a9d25a")
+	)
+	(wire
+		(pts
 			(xy 45.72 38.1) (xy 46.99 38.1)
 		)
 		(stroke
@@ -1631,6 +1647,16 @@
 			(type default)
 		)
 		(uuid "07f39522-cb63-484a-a997-6486d73fb1c8")
+	)
+	(wire
+		(pts
+			(xy 81.28 48.26) (xy 81.28 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "09240796-b508-4bf9-b2e7-0c8d21e5e61d")
 	)
 	(bus
 		(pts
@@ -1664,6 +1690,26 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 34.29) (xy 91.44 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56648269-a90f-4585-b1f5-3c63efd79e46")
+	)
+	(wire
+		(pts
+			(xy 91.44 29.21) (xy 100.33 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58013859-3bd9-480d-a84a-0c5c84e8336a")
+	)
+	(wire
+		(pts
 			(xy 30.48 17.78) (xy 59.69 17.78)
 		)
 		(stroke
@@ -1684,7 +1730,7 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 29.21) (xy 100.33 29.21)
+			(xy 85.09 29.21) (xy 91.44 29.21)
 		)
 		(stroke
 			(width 0)
@@ -1881,6 +1927,16 @@
 			(type default)
 		)
 		(uuid "fd58b062-2e3b-4b26-8781-ceb8106c1117")
+	)
+	(wire
+		(pts
+			(xy 81.28 34.29) (xy 91.44 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff3386b0-4128-43ed-b1ad-5458b27cc2e6")
 	)
 	(table
 		(column_count 3)
@@ -2201,15 +2257,15 @@
 		)
 		(uuid "378082d8-3c4d-4181-aaa9-06d0e3a6490d")
 	)
-	(label "PWRMUX_OUT"
-		(at 81.28 48.26 0)
+	(label "~{CHARGING}"
+		(at 59.69 20.32 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "8850c89c-9b54-438a-807f-92346c649f0c")
+		(uuid "667ae7fe-5d7a-4358-899e-562cea07ee6a")
 	)
 	(label "~{CHARGING}"
 		(at 83.82 43.18 0)
@@ -2270,6 +2326,17 @@
 			(justify right bottom)
 		)
 		(uuid "fa549619-cf73-463c-90b2-2f5504f41c19")
+	)
+	(hierarchical_label "~{CHARGING}"
+		(shape input)
+		(at 30.48 20.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2ebe8282-21e5-4f36-b726-8bb1e5ee24ae")
 	)
 	(hierarchical_label "BATTERY_POWER"
 		(shape input)

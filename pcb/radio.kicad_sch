@@ -4334,7 +4334,7 @@
 		(uuid "819a71fa-0b70-4fe9-9676-f6c80c7eca3c")
 	)
 	(label "RF1"
-		(at 203.2 144.78 0)
+		(at 204.47 144.78 0)
 		(effects
 			(font
 				(size 1.27 1.27)

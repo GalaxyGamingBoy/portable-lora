@@ -425,6 +425,10 @@
         "SWDIO",
         "SWDCLK"
       ],
+      "UART": [
+        "TX",
+        "RX"
+      ],
       "USB": [
         "DP",
         "DM",
@@ -479,7 +483,7 @@
         "uuid": "3aea982e-4417-4c9b-a78c-c25e152fadbd"
       }
     ],
-    "used_designators": "AE1,L1-10,IC1-2,R1-21,BT1-2,#FLG1-3,U1-4,SW1,C1-46,FB1,Y1-3,#PWR1-69,D1-2,Q1,J1-2",
+    "used_designators": "AE1,L1-10,IC1-2,R1-21,BT1-2,#FLG1-3,U1-4,SW1,FB1,C1-46,Y1-3,#PWR1-69,D1-2,Q1,J1-4",
     "variants": []
   },
   "sheets": [
