@@ -695,6 +695,340 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:NetTie_2"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "NT"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "NetTie_2"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Net tie, 2 pins"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Net*Tie*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NetTie_2_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NetTie_2_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:NetTie_4_Cross"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "NT"
+				(at 0.635 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "NetTie_4_Cross"
+				(at 0.635 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Net tie, 4 pins, cross"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "net tie short"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Net*Tie*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NetTie_4_Cross_0_1"
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 0 1.27)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NetTie_4_Cross_1_1"
+				(pin passive line
+					(at -2.54 0 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 0 180)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -2492,12 +2826,6 @@
 		(uuid "03b14628-34c9-4d7d-a8e9-0d399b415c17")
 	)
 	(junction
-		(at 153.67 64.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "03d38218-369b-42bc-8870-708c7471c530")
-	)
-	(junction
 		(at 212.09 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2508,6 +2836,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0e715a5e-44ba-458d-9485-5347823985c6")
+	)
+	(junction
+		(at 138.43 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "13efa784-8bc3-4457-a05d-a0e7c20588bb")
 	)
 	(junction
 		(at 172.72 40.64)
@@ -2582,6 +2916,12 @@
 		(uuid "93fbf425-891d-4545-8a39-5f56fdf168d3")
 	)
 	(junction
+		(at 140.97 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "981ac898-5b3a-4965-be8b-c6dbc131ef62")
+	)
+	(junction
 		(at 252.73 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2610,12 +2950,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a852941f-0e67-45db-9a16-1986dcee78a9")
-	)
-	(junction
-		(at 154.94 64.77)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b4e49776-2bc4-4042-ac0a-8edcf3fcca3a")
 	)
 	(junction
 		(at 186.69 104.14)
@@ -2691,7 +3025,7 @@
 		(uuid "30bc8285-3c53-457e-8756-49f6eceeb31e")
 	)
 	(bus_entry
-		(at 151.13 54.61)
+		(at 138.43 54.61)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
@@ -2727,6 +3061,15 @@
 		(uuid "55786059-9c26-4007-8ae8-fec6ff65e836")
 	)
 	(bus_entry
+		(at 275.59 104.14)
+		(size 2.54 -2.54)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dc5a501-750f-4387-aab9-04fade4cc1e0")
+	)
+	(bus_entry
 		(at 250.19 69.85)
 		(size 2.54 2.54)
 		(stroke
@@ -2743,15 +3086,6 @@
 			(type default)
 		)
 		(uuid "682a685b-a9fa-46ed-ac55-ffe5d7726750")
-	)
-	(bus_entry
-		(at 275.59 104.14)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "73b9b99b-871b-4e0c-abae-c67a7d6b5540")
 	)
 	(bus_entry
 		(at 71.12 71.12)
@@ -2772,7 +3106,7 @@
 		(uuid "7b97fcc2-7c98-46fd-b384-b53b240f5687")
 	)
 	(bus_entry
-		(at 153.67 54.61)
+		(at 140.97 54.61)
 		(size -2.54 -2.54)
 		(stroke
 			(width 0)
@@ -2992,16 +3326,6 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 64.77) (xy 153.67 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07ff6546-81f1-4a84-9d64-81118816cc64")
-	)
-	(wire
-		(pts
 			(xy 205.74 109.22) (xy 212.09 109.22)
 		)
 		(stroke
@@ -3110,15 +3434,15 @@
 		)
 		(uuid "1cbad33c-3256-4e51-835c-c2ce44c336f3")
 	)
-	(wire
+	(bus
 		(pts
-			(xy 154.94 64.77) (xy 157.48 64.77)
+			(xy 278.13 83.82) (xy 278.13 101.6)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "22e1ff97-7f11-4356-ab59-0916275c940d")
+		(uuid "2219d948-5108-4369-97e9-e0fb9e2f620b")
 	)
 	(polyline
 		(pts
@@ -3129,16 +3453,6 @@
 			(type default)
 		)
 		(uuid "282278e0-e51b-4a8a-838d-827d76b140fe")
-	)
-	(wire
-		(pts
-			(xy 153.67 54.61) (xy 153.67 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29433255-85a2-4bfd-979b-c227d775a7cc")
 	)
 	(wire
 		(pts
@@ -3189,6 +3503,16 @@
 			(type default)
 		)
 		(uuid "2ef80f1a-9420-4800-8e78-2c285f48238d")
+	)
+	(wire
+		(pts
+			(xy 140.97 55.88) (xy 140.97 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31973412-c112-4acb-b634-b9a7ae600b19")
 	)
 	(wire
 		(pts
@@ -3249,6 +3573,16 @@
 			(type default)
 		)
 		(uuid "350ae74b-07e8-4595-959e-f82208b38cb3")
+	)
+	(wire
+		(pts
+			(xy 138.43 54.61) (xy 138.43 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3c874379-f597-4064-8856-e9e95ade658a")
 	)
 	(wire
 		(pts
@@ -3612,16 +3946,6 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 64.77) (xy 154.94 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "815b6f38-e8df-44f4-ad26-9c159ef1105c")
-	)
-	(wire
-		(pts
 			(xy 22.86 81.28) (xy 30.48 81.28)
 		)
 		(stroke
@@ -3639,16 +3963,6 @@
 			(type default)
 		)
 		(uuid "86ca9e9f-70e8-483f-87f2-b9fb7e1c661b")
-	)
-	(bus
-		(pts
-			(xy 278.13 86.36) (xy 278.13 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8849f887-a098-4150-bc94-153ccc8850d9")
 	)
 	(wire
 		(pts
@@ -3689,16 +4003,6 @@
 			(type default)
 		)
 		(uuid "8cf3a1b6-d2a9-4d52-a343-a7bad474106d")
-	)
-	(wire
-		(pts
-			(xy 151.13 54.61) (xy 151.13 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8e58e7a1-75bc-4e96-be96-048846201411")
 	)
 	(wire
 		(pts
@@ -3789,6 +4093,16 @@
 			(type default)
 		)
 		(uuid "a24030ac-1ff0-4e1c-bc03-a296c49e8ba4")
+	)
+	(wire
+		(pts
+			(xy 138.43 66.04) (xy 138.43 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4622bcc-04d9-41ed-b428-f631717d4540")
 	)
 	(wire
 		(pts
@@ -3909,6 +4223,16 @@
 			(type default)
 		)
 		(uuid "b9254fd9-f06c-4501-bae7-3c944a5dd756")
+	)
+	(wire
+		(pts
+			(xy 140.97 54.61) (xy 140.97 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba611b95-96c4-49a2-8ad0-f2cc6b3232d6")
 	)
 	(wire
 		(pts
@@ -4200,16 +4524,6 @@
 		)
 		(uuid "f0853a14-c7a1-48d4-9888-850b308f5559")
 	)
-	(bus
-		(pts
-			(xy 278.13 93.98) (xy 280.67 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f1fe6594-d62d-4edf-8410-fcb85972e107")
-	)
 	(polyline
 		(pts
 			(xy 215.9 64.77) (xy 168.91 64.77)
@@ -4411,7 +4725,7 @@
 		(uuid "531e1018-f5e5-43ce-8bea-71fae9b74f7e")
 	)
 	(label "VBAT"
-		(at 151.13 55.88 270)
+		(at 138.43 55.88 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4441,7 +4755,7 @@
 		(uuid "611cbf02-fd16-4ad5-8cf9-6324fe55d33e")
 	)
 	(label "VBAT_IO"
-		(at 153.67 55.88 270)
+		(at 140.97 55.88 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4591,12 +4905,12 @@
 		(uuid "a33079e0-162b-42db-889f-ff7694421075")
 	)
 	(label "RF[1..2]"
-		(at 280.67 93.98 90)
+		(at 278.13 83.82 270)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "a76c66d0-6a17-4aeb-8974-3042b87b64ad")
 	)
@@ -4886,7 +5200,7 @@
 	)
 	(hierarchical_label "IQR"
 		(shape bidirectional)
-		(at 38.1 194.31 0)
+		(at 43.18 194.31 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5844,6 +6158,85 @@
 		)
 	)
 	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 138.43 66.04 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2e79b56e-120b-4349-86e0-d7690e10455b")
+		(property "Reference" "#FLG07"
+			(at 136.525 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 134.62 66.0399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 138.43 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 138.43 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a32fa5f7-9573-4c7c-a722-5dfa47a88132")
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/a476b301-6fbc-43dc-be53-0aad5a6f74bb"
+					(reference "#FLG07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:L")
 		(at 182.88 46.99 90)
 		(unit 1)
@@ -5925,7 +6318,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 154.94 68.58 0)
+		(at 140.97 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5936,7 +6329,7 @@
 		(fields_autoplaced yes)
 		(uuid "35961593-5318-405a-be7a-6a6eadb8561b")
 		(property "Reference" "C42"
-			(at 158.75 67.3099 0)
+			(at 144.78 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5947,7 +6340,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 158.75 69.8499 0)
+			(at 144.78 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5958,7 +6351,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 155.9052 72.39 0)
+			(at 141.9352 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5969,7 +6362,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 68.58 0)
+			(at 140.97 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5980,7 +6373,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 154.94 68.58 0)
+			(at 140.97 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6080,6 +6473,88 @@
 			(project "MobileLoRa"
 				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/a476b301-6fbc-43dc-be53-0aad5a6f74bb"
 					(reference "C32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:NetTie_2")
+		(at 40.64 194.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3ba34dc8-b47e-45f6-98df-a001b488d095")
+		(property "Reference" "NT11"
+			(at 40.64 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_2"
+			(at 40.64 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Net tie, 2 pins"
+			(at 40.64 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30dbb802-ee31-4098-8796-05fd1af87c26")
+		)
+		(pin "2"
+			(uuid "443727e9-5577-41ac-855a-a74b0ba62559")
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/a476b301-6fbc-43dc-be53-0aad5a6f74bb"
+					(reference "NT11")
 					(unit 1)
 				)
 			)
@@ -6247,7 +6722,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 154.94 72.39 0)
+		(at 140.97 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6258,7 +6733,7 @@
 		(fields_autoplaced yes)
 		(uuid "3e784ec9-594e-4dd5-98ad-66c9096fb02b")
 		(property "Reference" "#PWR057"
-			(at 154.94 78.74 0)
+			(at 140.97 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6269,17 +6744,18 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 154.94 77.47 0)
+			(at 143.51 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 154.94 72.39 0)
+			(at 140.97 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6290,7 +6766,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 154.94 72.39 0)
+			(at 140.97 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6301,7 +6777,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 154.94 72.39 0)
+			(at 140.97 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6478,6 +6954,85 @@
 			(project "MobileLoRa"
 				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/a476b301-6fbc-43dc-be53-0aad5a6f74bb"
 					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 140.97 55.88 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4855ecfb-9f68-4246-adcd-4c0c57a1b3fe")
+		(property "Reference" "#FLG06"
+			(at 142.875 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 144.78 55.8799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 140.97 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 140.97 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76cd0fd8-dc71-44eb-9e07-57f07d060fdd")
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/a476b301-6fbc-43dc-be53-0aad5a6f74bb"
+					(reference "#FLG06")
 					(unit 1)
 				)
 			)
@@ -6965,6 +7520,93 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:NetTie_4_Cross")
+		(at 140.97 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "58a99c62-08bc-48bf-811b-8c9cfee549e2")
+		(property "Reference" "NT12"
+			(at 130.556 66.294 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NetTie_4_Cross"
+			(at 130.556 68.834 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 140.97 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Net tie, 4 pins, cross"
+			(at 140.97 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ac2fa14-183f-4e44-926a-597624fa4d49")
+		)
+		(pin "3"
+			(uuid "e078bdae-0660-492b-8b2f-5ca46efcaad5")
+		)
+		(pin "4"
+			(uuid "89761e2f-1f50-4227-80b6-1da79a4f4945")
+		)
+		(pin "2"
+			(uuid "81184b70-e11e-4420-850f-b6882bf7dadf")
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/a476b301-6fbc-43dc-be53-0aad5a6f74bb"
+					(reference "NT12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 212.09 147.32 270)
 		(unit 1)
@@ -7037,6 +7679,84 @@
 			(project "MobileLoRa"
 				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/a476b301-6fbc-43dc-be53-0aad5a6f74bb"
 					(reference "#PWR051")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 143.51 67.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "62805f8a-736e-4d66-8912-cf8d17f7f92e")
+		(property "Reference" "#PWR07"
+			(at 143.51 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 143.51 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 143.51 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da5cbb43-ebb5-4076-a433-2bfbe62142e0")
+		)
+		(instances
+			(project "MobileLoRa"
+				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/a476b301-6fbc-43dc-be53-0aad5a6f74bb"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -9836,84 +10556,6 @@
 			(project "MobileLoRa"
 				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/a476b301-6fbc-43dc-be53-0aad5a6f74bb"
 					(reference "C33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 157.48 64.77 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ff91494c-d7a2-4e3c-b458-27256867d112")
-		(property "Reference" "#PWR058"
-			(at 157.48 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 157.48 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 157.48 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "340e7473-91e9-4867-b3a6-826bf45d95c5")
-		)
-		(instances
-			(project "MobileLoRa"
-				(path "/3aea982e-4417-4c9b-a78c-c25e152fadbd/a476b301-6fbc-43dc-be53-0aad5a6f74bb"
-					(reference "#PWR058")
 					(unit 1)
 				)
 			)
