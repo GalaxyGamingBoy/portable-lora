@@ -2642,10 +2642,6 @@
 		(uuid "fe70427e-81be-45a2-b17d-0f6475c40613")
 	)
 	(no_connect
-		(at 46.99 31.75)
-		(uuid "cde5cd9e-58ae-4a49-82a5-17bfe43aea51")
-	)
-	(no_connect
 		(at 251.46 58.42)
 		(uuid "fed9248e-d07c-4d6d-8d55-51706ac66996")
 	)
@@ -4674,7 +4670,7 @@
 		)
 		(uuid "cef8c897-cfb6-4ef7-9e3b-5a5046daecb5")
 	)
-	(label "DIO3"
+	(label "DIO1"
 		(at 29.21 194.31 0)
 		(effects
 			(font
